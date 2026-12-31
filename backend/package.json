@@ -1,0 +1,12 @@
+{
+  "name": "dark-shadows-ai-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure Gemini API backend for DARK SHADOWS",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
